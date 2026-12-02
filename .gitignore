@@ -1,0 +1,32 @@
+# Build products
+*.o
+*.a
+*~
+bin/*
+!bin/.gitkeep
+
+src/vozinit
+src/voz1b1
+src/voztie
+src/jozov
+src/jovoz
+src/boz
+
+qhull/src/qhull
+qhull/src/qconvex
+qhull/src/qdelaunay
+qhull/src/qhalf
+qhull/src/qvoronoi
+qhull/src/rbox
+qhull/src/user_eg
+qhull/src/user_eg2
+
+# Example outputs (make examples)
+examples/uniform_grid
+examples/single_halo
+examples/eight_halos
+examples/*.raw
+examples/*.dat
+examples/*.txt
+examples/part.*
+examples/scr*

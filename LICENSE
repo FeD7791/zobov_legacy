@@ -1,0 +1,39 @@
+This repository redistributes, unmodified, the voboz1.2 package
+(VOBOZ / ZOBOV by Mark C. Neyrinck, v1.2 modifications by Rick Wagner),
+which bundles Qhull. Each component keeps its ORIGINAL license terms,
+reproduced below. No new license is granted or implied by this repository.
+
+==========================================================================
+1. VOBOZ / ZOBOV  (src/, examples/, top-level Makefile and README)
+==========================================================================
+
+Mini-License, as stated in the original README of voboz1.2
+(Jan 16, 2008):
+
+  This is free software.  It may be freely copied, modified, and
+  redistributed, as long as the authors are acknowledged.  There is no
+  warranty or other guarantee of fitness for VOBOZ or ZOBOV; they are
+  provided "as are."
+
+The ZOBOV v1.0 documentation (zobovhelp.html, last updated Jan 5, 2008)
+states the same terms: free software that may be freely copied,
+modified, and redistributed, as long as ZOBOV and its author are
+acknowledged, provided "as is" with no warranty.
+
+Authors: Mark C. Neyrinck (VOBOZ, ZOBOV); Rick Wagner (v1.2 changes).
+
+==========================================================================
+2. Qhull  (qhull/)
+==========================================================================
+
+Qhull is distributed under its own terms, contained in full in
+qhull/COPYING.txt, which MUST accompany any redistribution.
+Qhull, Copyright (c) 1993-2003, The Geometry Center, University of
+Minnesota. Original source: http://www.qhull.org
+
+==========================================================================
+NO WARRANTY
+==========================================================================
+
+All software in this repository is provided "AS IS", without warranty
+of any kind, express or implied.
